@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Свежие фрукты и овощи</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background: #f5f5f5; }
+    header { background: #27ae60; color: white; padding: 25px; text-align: center; }
+    .container { padding: 15px; max-width: 600px; margin: auto; }
+    .card { background: white; padding: 15px; margin-bottom: 15px; border-radius: 12px; box-shadow: 0 3px 8px rgba(0,0,0,0.08); }
+    h1 { margin: 0; font-size: 24px; }
+    h2 { margin-top: 0; }
+    .btn { display: block; width: 100%; text-align: center; padding: 12px; background: #2ecc71; color: white; text-decoration: none; border-radius: 8px; margin-top: 10px; font-weight: bold; }
+    .btn.secondary { background: #3498db; }
+    .price { font-weight: bold; margin-top: 5px; }
+    .product { margin-bottom: 10px; }
+    .badge { display: inline-block; background: #e74c3c; color: white; padding: 5px 10px; border-radius: 20px; font-size: 12px; margin-bottom: 10px; }
+    .review { font-size: 14px; color: #555; margin-top: 10px; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Свежие фрукты и овощи 🍎🥦</h1>
+  <p>Доставка в день заказа • Лучшие цены</p>
+</header>
+
+<div class="container">
+
+  <div class="card">
+    <span class="badge">🔥 Сегодня в наличии</span>
+    <div class="product">🍎 Яблоки <div class="price">от 2€ / кг</div></div>
+    <div class="product">🍌 Бананы <div class="price">от 1.8€ / кг</div></div>
+    <div class="product">🍊 Апельсины <div class="price">от 2.2€ / кг</div></div>
+    <div class="product">🥔 Картофель <div class="price">от 1€ / кг</div></div>
+    <div class="product">🍅 Помидоры <div class="price">от 2.5€ / кг</div></div>
+  </div>
+
+  <div class="card">
+    <h2>📩 Сделать заказ</h2>
+    <p>Нажмите и напишите нам — отвечаем быстро:</p>
+    <a class="btn" href="https://vk.me/join/Qfr5TvZbRL/2mpUNhnc0IHXR41TCVEFlMP0=">Заказать через VK</a>
+    <a class="btn secondary" href="https://max.ru/join/dPGEKD45yialA_WJBrAlNctARSPNXi1JBkbi68z9GY4">Заказать через MAX</a>
+  </div>
+
+  <div class="card">
+    <h2>💬 Отзывы клиентов</h2>
+    <div class="review">"Очень свежие продукты, заказываю постоянно"</div>
+    <div class="review">"Быстрая доставка и хорошие цены"</div>
+  </div>
+
+  <div class="card">
+    <h2>⚡ Почему выбирают нас?</h2>
+    <ul>
+      <li>Свежий товар каждый день</li>
+      <li>Ответ в течение минут</li>
+      <li>Выгодные цены</li>
+      <li>Удобный заказ через чат</li>
+    </ul>
+  </div>
+
+</div>
+
+</body>
+</html>
